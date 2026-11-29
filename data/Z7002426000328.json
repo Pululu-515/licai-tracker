@@ -3,9 +3,9 @@
   "prodName": "徽银理财安盈稳健日开7号理财产品260395",
   "orgName": "徽银理财有限责任公司",
   "source": "hsbankwm.com（徽银理财官网）",
-  "lastUpdated": "2026/11/27 07:56:23",
-  "lastChangeAt": "2026/11/27 07:56:23",
-  "valuesSig": "65dc7176ee8ea586",
+  "lastUpdated": "2026/11/29 06:57:54",
+  "lastChangeAt": "2026/11/29 06:57:54",
+  "valuesSig": "c6f640f3adc47073",
   "shares": {
     "PNHY260395A": {
       "rows": [
@@ -213,6 +213,11 @@
           "date": "2026-11-26",
           "nav": "1.005044",
           "acumlt": "1.005044"
+        },
+        {
+          "date": "2026-11-27",
+          "nav": "1.005034",
+          "acumlt": "1.005034"
         }
       ]
     }
