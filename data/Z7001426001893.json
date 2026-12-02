@@ -1,11 +1,11 @@
 {
   "prodRegCode": "Z7001426001893",
-  "prodName": "阳光金日添利9号",
+  "prodName": "阳光金日添利9号D",
   "orgName": "光大理财有限责任公司",
   "source": "cebwm.com（光大理财官网）+ chinawealth.com.cn（中国理财网）",
-  "lastUpdated": "2026/11/29 06:59:54",
-  "lastChangeAt": "2026/11/29 06:59:54",
-  "valuesSig": "149c3a721bc82445",
+  "lastUpdated": "2026/12/2 21:17:32",
+  "lastChangeAt": "2026/12/2 21:17:32",
+  "valuesSig": "3b5a2163a7de8bf5",
   "shares": {
     "EW8730D": {
       "rows": [
@@ -510,6 +510,13 @@
           "date": "2026-11-26",
           "nav": "1.0107",
           "acumlt": "1.0107",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-01",
+          "nav": "1.0108",
+          "acumlt": "1.0108",
           "yieldPerMyriad": "",
           "yieldSevenDay": ""
         }
