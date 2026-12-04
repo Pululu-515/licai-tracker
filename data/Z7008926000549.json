@@ -3,9 +3,9 @@
   "prodName": "北银理财京华远见春系列智远21天持有期1号理财产品",
   "orgName": "北银理财有限责任公司",
   "source": "beijingbobwealth.com.cn（北银理财官网）",
-  "lastUpdated": "2026/11/29 06:59:39",
-  "lastChangeAt": "2026/11/29 06:59:39",
-  "valuesSig": "9370f3e624123c00",
+  "lastUpdated": "2026/12/4 00:52:01",
+  "lastChangeAt": "2026/12/4 00:52:01",
+  "valuesSig": "8ca942948877ae9b",
   "shares": {
     "YJ01260823A": {
       "rows": [
@@ -437,6 +437,13 @@
           "yieldSevenDay": ""
         },
         {
+          "date": "2026-11-24",
+          "nav": "1.011564",
+          "acumlt": "1.011564",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
           "date": "2026-11-25",
           "nav": "1.011561",
           "acumlt": "1.011561",
@@ -444,9 +451,37 @@
           "yieldSevenDay": ""
         },
         {
+          "date": "2026-11-26",
+          "nav": "1.011542",
+          "acumlt": "1.011542",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
           "date": "2026-11-27",
           "nav": "1.011532",
           "acumlt": "1.011532",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-11-30",
+          "nav": "1.011603",
+          "acumlt": "1.011603",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-01",
+          "nav": "1.011678",
+          "acumlt": "1.011678",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-02",
+          "nav": "1.01176",
+          "acumlt": "1.01176",
           "yieldPerMyriad": "",
           "yieldSevenDay": ""
         }

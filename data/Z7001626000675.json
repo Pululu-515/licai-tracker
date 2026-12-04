@@ -3,9 +3,9 @@
   "prodName": "招银理财招睿添利日开25号固定收益类理财计划",
   "orgName": "招银理财有限责任公司",
   "source": "cmbchinawm.com（招银理财官网）",
-  "lastUpdated": "2026/11/16 16:34:42",
-  "lastChangeAt": "2026/11/16 07:46:21",
-  "valuesSig": "2b932909aceba2a2",
+  "lastUpdated": "2026/12/4 00:50:55",
+  "lastChangeAt": "2026/12/4 00:50:55",
+  "valuesSig": "1f81830bea3a5501",
   "shares": {
     "132152A": {
       "rows": [
@@ -517,6 +517,104 @@
           "date": "2026-11-13",
           "nav": "1.0100",
           "acumlt": "1.0100",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-11-16",
+          "nav": "1.0101",
+          "acumlt": "1.0101",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-11-17",
+          "nav": "1.0103",
+          "acumlt": "1.0103",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-11-18",
+          "nav": "1.0103",
+          "acumlt": "1.0103",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-11-19",
+          "nav": "1.0104",
+          "acumlt": "1.0104",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-11-20",
+          "nav": "1.0104",
+          "acumlt": "1.0104",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-11-23",
+          "nav": "1.0105",
+          "acumlt": "1.0105",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-11-24",
+          "nav": "1.0106",
+          "acumlt": "1.0106",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-11-25",
+          "nav": "1.0106",
+          "acumlt": "1.0106",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-11-26",
+          "nav": "1.0106",
+          "acumlt": "1.0106",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-11-27",
+          "nav": "1.0107",
+          "acumlt": "1.0107",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-11-30",
+          "nav": "1.0108",
+          "acumlt": "1.0108",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-01",
+          "nav": "1.0109",
+          "acumlt": "1.0109",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-02",
+          "nav": "1.0110",
+          "acumlt": "1.0110",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-03",
+          "nav": "1.0110",
+          "acumlt": "1.0110",
           "yieldPerMyriad": "",
           "yieldSevenDay": ""
         }
