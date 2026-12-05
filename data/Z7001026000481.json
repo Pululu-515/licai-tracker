@@ -3,9 +3,9 @@
   "prodName": "中银理财-稳富纯债14天持有期4号",
   "orgName": "中银理财有限责任公司",
   "source": "chinawealth.com.cn（中国理财网）",
-  "lastUpdated": "2026/12/4 00:51:25",
-  "lastChangeAt": "2026/12/4 00:51:25",
-  "valuesSig": "2cd9ef6f31f4737f",
+  "lastUpdated": "2026/12/5 07:18:10",
+  "lastChangeAt": "2026/12/5 07:18:10",
+  "valuesSig": "e1fc56a4d16a3f8c",
   "shares": {
     "CYQWFCZ14D4A": {
       "rows": [
@@ -475,6 +475,13 @@
           "date": "2026-12-01",
           "nav": "1.008729",
           "acumlt": "1.008729",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-02",
+          "nav": "1.008858",
+          "acumlt": "1.008858",
           "yieldPerMyriad": "",
           "yieldSevenDay": ""
         }
