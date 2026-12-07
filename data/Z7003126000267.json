@@ -3,9 +3,9 @@
   "prodName": "苏银理财恒源鑫泰量化日开1号",
   "orgName": "苏银理财有限责任公司",
   "source": "chinawealth.com.cn（中国理财网）",
-  "lastUpdated": "2026/12/6 07:01:34",
-  "lastChangeAt": "2026/12/5 07:15:02",
-  "valuesSig": "ec9c190344091f2b",
+  "lastUpdated": "2026/12/7 07:38:52",
+  "lastChangeAt": "2026/12/7 07:38:52",
+  "valuesSig": "b4d5cbda09fe1961",
   "shares": {
     "J23852": {
       "rows": [
@@ -713,6 +713,13 @@
           "date": "2026-12-03",
           "nav": "1.009774",
           "acumlt": "1.009774",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-04",
+          "nav": "1.00982",
+          "acumlt": "1.00982",
           "yieldPerMyriad": "",
           "yieldSevenDay": ""
         }
