@@ -3,9 +3,9 @@
   "prodName": "招银理财招睿添利日开25号固定收益类理财计划",
   "orgName": "招银理财有限责任公司",
   "source": "cmbchinawm.com（招银理财官网）",
-  "lastUpdated": "2026/12/4 00:50:55",
-  "lastChangeAt": "2026/12/4 00:50:55",
-  "valuesSig": "1f81830bea3a5501",
+  "lastUpdated": "2026/12/12 14:35:31",
+  "lastChangeAt": "2026/12/12 14:35:31",
+  "valuesSig": "a5e4c01422fd64e2",
   "shares": {
     "132152A": {
       "rows": [
@@ -615,6 +615,41 @@
           "date": "2026-12-03",
           "nav": "1.0110",
           "acumlt": "1.0110",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-04",
+          "nav": "1.0111",
+          "acumlt": "1.0111",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-07",
+          "nav": "1.0112",
+          "acumlt": "1.0112",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-08",
+          "nav": "1.0113",
+          "acumlt": "1.0113",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-09",
+          "nav": "1.0113",
+          "acumlt": "1.0113",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-10",
+          "nav": "1.0113",
+          "acumlt": "1.0113",
           "yieldPerMyriad": "",
           "yieldSevenDay": ""
         }
