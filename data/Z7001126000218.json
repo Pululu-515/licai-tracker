@@ -3,9 +3,9 @@
   "prodName": "农银理财农银匠心·灵动14天理财产品第9期",
   "orgName": "农银理财有限责任公司",
   "source": "abcwealth.com.cn（农银理财官网）",
-  "lastUpdated": "2026/12/14 13:39:23",
-  "lastChangeAt": "2026/12/12 14:33:09",
-  "valuesSig": "ce9f33a8f39ac165",
+  "lastUpdated": "2026/12/15 19:17:48",
+  "lastChangeAt": "2026/12/15 19:17:48",
+  "valuesSig": "5f4b9c57cc940bda",
   "shares": {
     "NYJXLD1409G": {
       "rows": [
@@ -820,6 +820,20 @@
           "acumlt": "1.019392",
           "yieldPerMyriad": "0",
           "yieldSevenDay": "0.0569"
+        },
+        {
+          "date": "2026-12-14",
+          "nav": "1.0197",
+          "acumlt": "1.0197",
+          "yieldPerMyriad": "0",
+          "yieldSevenDay": "0.0528"
+        },
+        {
+          "date": "2026-12-15",
+          "nav": "1.019948",
+          "acumlt": "1.019948",
+          "yieldPerMyriad": "0",
+          "yieldSevenDay": "0.0581"
         }
       ]
     }
