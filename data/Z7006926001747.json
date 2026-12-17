@@ -3,9 +3,9 @@
   "prodName": "浦银理财益恒利周周定开1号",
   "orgName": "浦银理财有限责任公司",
   "source": "chinawealth.com.cn（中国理财网）",
-  "lastUpdated": "2026/12/14 13:40:49",
-  "lastChangeAt": "2026/12/8 10:42:33",
-  "valuesSig": "1e6345c16a2a9135",
+  "lastUpdated": "2026/12/17 05:33:31",
+  "lastChangeAt": "2026/12/17 05:33:31",
+  "valuesSig": "19e49e1a236d8206",
   "shares": {
     "2501260791": {
       "rows": [
@@ -153,6 +153,13 @@
           "date": "2026-12-07",
           "nav": "1.0086",
           "acumlt": "1.0086",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-14",
+          "nav": "1.0089",
+          "acumlt": "1.0089",
           "yieldPerMyriad": "",
           "yieldSevenDay": ""
         }

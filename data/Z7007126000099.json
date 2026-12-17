@@ -3,9 +3,9 @@
   "prodName": "上银理财“领航精选”系列开放式理财产品WPLK26D0101期",
   "orgName": "上银理财有限责任公司",
   "source": "chinawealth.com.cn（中国理财网）",
-  "lastUpdated": "2026/12/15 19:17:18",
-  "lastChangeAt": "2026/12/15 19:17:18",
-  "valuesSig": "60425753eea02079",
+  "lastUpdated": "2026/12/17 05:30:41",
+  "lastChangeAt": "2026/12/17 05:30:41",
+  "valuesSig": "1ac596d6595e41d0",
   "shares": {
     "WPLK26D0101A": {
       "rows": [
@@ -1329,6 +1329,13 @@
           "date": "2026-12-14",
           "nav": "1.0275",
           "acumlt": "1.0275",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-15",
+          "nav": "1.0276",
+          "acumlt": "1.0276",
           "yieldPerMyriad": "",
           "yieldSevenDay": ""
         }
