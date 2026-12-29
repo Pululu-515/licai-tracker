@@ -3,9 +3,9 @@
   "prodName": "北银理财京华远见春系列智远21天持有期1号理财产品",
   "orgName": "北银理财有限责任公司",
   "source": "beijingbobwealth.com.cn（北银理财官网）",
-  "lastUpdated": "2026/12/28 05:57:09",
-  "lastChangeAt": "2026/12/26 05:37:42",
-  "valuesSig": "156403249d88a1a1",
+  "lastUpdated": "2026/12/29 06:56:35",
+  "lastChangeAt": "2026/12/29 06:56:35",
+  "valuesSig": "f5732f3a2c25fda5",
   "shares": {
     "YJ01260823A": {
       "rows": [
@@ -601,6 +601,13 @@
           "date": "2026-12-25",
           "nav": "1.011801",
           "acumlt": "1.011801",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-28",
+          "nav": "1.01181",
+          "acumlt": "1.01181",
           "yieldPerMyriad": "",
           "yieldSevenDay": ""
         }

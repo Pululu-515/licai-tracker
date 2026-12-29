@@ -3,9 +3,9 @@
   "prodName": "中银理财-稳富全球配置日开",
   "orgName": "中银理财有限责任公司",
   "source": "chinawealth.com.cn（中国理财网）",
-  "lastUpdated": "2026/12/28 05:57:04",
-  "lastChangeAt": "2026/12/26 05:37:37",
-  "valuesSig": "a9336ed060822a2f",
+  "lastUpdated": "2026/12/29 06:56:30",
+  "lastChangeAt": "2026/12/29 06:56:30",
+  "valuesSig": "967d857894675e58",
   "shares": {
     "WFQQPZRKA": {
       "rows": [
@@ -797,6 +797,13 @@
           "date": "2026-12-23",
           "nav": "1.014674",
           "acumlt": "1.014674",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-24",
+          "nav": "1.014694",
+          "acumlt": "1.014694",
           "yieldPerMyriad": "",
           "yieldSevenDay": ""
         }
