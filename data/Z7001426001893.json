@@ -3,9 +3,9 @@
   "prodName": "阳光金日添利9号D",
   "orgName": "光大理财有限责任公司",
   "source": "cebwm.com（光大理财官网）+ chinawealth.com.cn（中国理财网）",
-  "lastUpdated": "2026/12/29 06:57:55",
-  "lastChangeAt": "2026/12/29 06:57:55",
-  "valuesSig": "494e6a7b3d0c2464",
+  "lastUpdated": "2026/12/31 06:03:30",
+  "lastChangeAt": "2026/12/31 06:03:30",
+  "valuesSig": "90e0167f160a2bc2",
   "shares": {
     "EW8730D": {
       "rows": [
@@ -664,6 +664,13 @@
           "date": "2026-12-28",
           "nav": "1.0117",
           "acumlt": "1.0117",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-30",
+          "nav": "1.0118",
+          "acumlt": "1.0118",
           "yieldPerMyriad": "",
           "yieldSevenDay": ""
         }
