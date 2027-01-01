@@ -3,9 +3,9 @@
   "prodName": "浦银理财双周鑫最短持有期116号理财产品",
   "orgName": "浦银理财有限责任公司",
   "source": "spdb-wm.com（浦银理财官网）",
-  "lastUpdated": "2026/12/31 05:55:19",
-  "lastChangeAt": "2026/12/31 05:55:19",
-  "valuesSig": "339bc5ed7c888ba0",
+  "lastUpdated": "2027/1/1 06:21:41",
+  "lastChangeAt": "2027/1/1 06:21:41",
+  "valuesSig": "13a5b14c3f06f3da",
   "shares": {
     "2501260175": {
       "rows": [
@@ -657,6 +657,13 @@
           "date": "2026-12-29",
           "nav": "1.00598",
           "acumlt": "1.00598",
+          "yieldPerMyriad": "",
+          "yieldSevenDay": ""
+        },
+        {
+          "date": "2026-12-30",
+          "nav": "1.00634",
+          "acumlt": "1.00634",
           "yieldPerMyriad": "",
           "yieldSevenDay": ""
         }
